@@ -21,3 +21,11 @@
 - Pricing, marketing and lower-priority features after core implementation.
 
 See the [current build blueprint](build-blueprint.md) for exact scope, the Rover comparison, and acceptance checks.
+
+## Owner-first release focus
+
+- Lead with My Pets. A person can create an account, build a reusable pet profile, and share it without booking a stay.
+- Owners can include selected care details and vaccination documents in a read-only copy for a groomer, vet, or other provider.
+- The link expires in 1, 7, or 30 days and the owner can revoke it. A recipient label is optional and serves as a reminder for the owner. Possession of the link grants access to the selected data while the link is active.
+- Keep the existing facility invitation and dated stay submission workflow available under My Stays & Boarding Desk.
+- Verify this release locally with fictional data. Cloudways deployment, live email and backup verification are release dependencies.

@@ -16,3 +16,5 @@ This repository is the source of truth for product decisions. The [app repositor
 - [Decisions and open questions](docs/decisions.md) — record changes here and update the current blueprint when scope changes.
 - [Original product research and launch plan](docs/original-product-plan.md) — competitor research, AI tool options, naming candidates and marketing. Historical timeline.
 - [Original AI prompts](docs/original-ai-prompts.md) — reusable planning, design and coding prompts. Use the current build blueprint for implementation scope.
+
+- [Approved screen designs](docs/approved-designs.md) — Today and Review & Share, with the four Today filters.

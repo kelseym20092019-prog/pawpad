@@ -1,0 +1,23 @@
+# Product decision log
+
+## 2026-12-02
+
+| Decision | Current direction |
+|---|---|
+| Product and buyer | One responsive web app for dog and cat boarding. Facilities are the buyers. Owners participate by invitation. |
+| Workspaces | Pet Profile for owners and Boarding Desk for facility staff. Facility admin is a permission level. |
+| Owner intake | Reuse one profile per pet. Include measurements, vaccination dates and proof, contacts, health and medications, food, routines, and behavior. Height is optional. Share a dated submission per stay. |
+| Staff workflow | Lead with Today: arrival count, pet summaries and immediate care instructions. Open the pet for full details. Include vaccination review, departures, kennel calendar, conflict prevention and check-in/out. |
+| Release scope | Start with Extreme high items in the current blueprint. Do a quick launch check with fictional records in the same session. Review lower priorities in two weeks. The earlier five-week plan is historical. |
+| Naming | StayRoster, Pet Profile and Boarding Desk are temporary. Final branding is open. |
+| Sequencing | Finish documentation now. Begin implementation in the app repository after the project owner gives the go-ahead. Design discussion, marketing and pricing are deferred. |
+| Decision ownership | Record new product decisions here. Update the current blueprint when a decision changes implementation scope. |
+
+## Open decisions
+
+- Final name and design direction.
+- App stack and deployment settings if the implementation repo has no existing setup when work starts.
+- Facility-specific vaccine requirements, admission policies and retention settings.
+- Pricing, marketing and lower-priority features after core implementation.
+
+See the [current build blueprint](build-blueprint.md) for exact scope, the Rover comparison, and acceptance checks.

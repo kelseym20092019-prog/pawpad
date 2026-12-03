@@ -46,3 +46,9 @@ See the [current build blueprint](build-blueprint.md) for exact scope, the Rover
 - An owner requests a run. A pending request temporarily holds it. Declining frees it. Staff see the pet name, run and dates before deciding. Full pet details and proof are released to facility staff after acceptance.
 - Acceptance shows and posts the boarder's instructions in the owner's stay. The owner can mark drop-off; staff separately confirm check-in. Accepted stays have a private two-way message thread.
 - Facility billing, paid owner reservations, location discovery, and vet/groomer sharing are outside this preview. Use the supplied palette and Finch's friendly, manageable flow as design inspiration for an original interface.
+
+## Petfence brand book
+
+- Public brand: Petfence. Tagline: Every Paw In Place. Use the paw-in-heart mark, Quicksand headings, Nunito body text, and the Matcha, Deep Matcha, Soft Sky, Alabaster, Chai, and Carob palette.
+- On phones, signed-in navigation uses Home, Pets, Updates, and Account. Boarder and owner permissions remain separate. Stay photos are shared with the owner and the facility; feeding and care tasks stay staff-only.
+- Publish public pages for boarding places, pet owners, pricing, about, help, privacy and terms. Business pricing, confirmed support details, native downloads, social links, and legally reviewed policies are release inputs. Payments, invoices and signed waivers are later scope.

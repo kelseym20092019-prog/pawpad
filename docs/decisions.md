@@ -38,3 +38,11 @@ See the [current build blueprint](build-blueprint.md) for exact scope, the Rover
 - Owners can add a photo to their pet profile.
 - Owners use the app free. Facilities are the intended paying customers; billing is deferred.
 - Defer nearby facility discovery, messaging and care updates, and groomer or vet sharing. Existing share links are preserved while sharing is removed from the main owner navigation.
+
+## Boarding accounts and reservation approval
+
+- Account type is fixed at signup and enforced on the server. Boarders use Boarding Desk. An owner signs up through a facility link and uses the pet and stay workspace.
+- Boarders configure facility information, species-compatible runs, nightly prices, drop-off instructions, and blackout dates. Owners see only available runs for their selected dates.
+- An owner requests a run. A pending request temporarily holds it. Declining frees it. Staff see the pet name, run and dates before deciding. Full pet details and proof are released to facility staff after acceptance.
+- Acceptance shows and posts the boarder's instructions in the owner's stay. The owner can mark drop-off; staff separately confirm check-in. Accepted stays have a private two-way message thread.
+- Facility billing, paid owner reservations, location discovery, and vet/groomer sharing are outside this preview. Use the supplied palette and Finch's friendly, manageable flow as design inspiration for an original interface.

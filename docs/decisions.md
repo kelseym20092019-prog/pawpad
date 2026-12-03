@@ -29,3 +29,12 @@ See the [current build blueprint](build-blueprint.md) for exact scope, the Rover
 - The link expires in 1, 7, or 30 days and the owner can revoke it. A recipient label is optional and serves as a reminder for the owner. Possession of the link grants access to the selected data while the link is active.
 - Keep the existing facility invitation and dated stay submission workflow available under My Stays & Boarding Desk.
 - Verify this release locally with fictional data. Cloudways deployment, live email and backup verification are release dependencies.
+
+## December 3 — Boarding-first workflow
+
+- Use the supplied mobile references for a warm cream background, evergreen primary actions, soft sage, sand and blue cards, rounded pet photos and simple navigation.
+- Owners book directly from a boarding facility’s booking link. Show available runs for the selected dates and species without displaying other customers or pets.
+- Staff opt in to online booking, set drop-off instructions, and see the pet and care details for each reservation. Owners can mark drop-off on arrival day. Staff still confirm receipt through check-in.
+- Owners can add a photo to their pet profile.
+- Owners use the app free. Facilities are the intended paying customers; billing is deferred.
+- Defer nearby facility discovery, messaging and care updates, and groomer or vet sharing. Existing share links are preserved while sharing is removed from the main owner navigation.
